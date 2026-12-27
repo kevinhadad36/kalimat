@@ -122,7 +122,7 @@ function drawFrame(g,f){const t=f/FPS;NOW=t;let i=TL.scenes.findIndex(s=>t<s.t1-
  drawActors(g,sc,c,t,set);front.forEach(l=>drawLayer(g,l,c,t,rise));
  const fl=fxt(sc,'flash',t);if(fl>=0&&fl<.5){g.fillStyle=`rgba(255,244,214,${(1-fl/.5)*.85})`;g.fillRect(-9,-9,W+18,H+18)}
  overlay(g,sc,t);g.restore();
- const u=t-sc.t0,e=sc.t1-t;const mask=(r,k)=>{g.save();g.fillStyle='#0d0720';g.beginPath();g.rect(0,0,W,H);if(r>2){if(k==='star'){for(let i=9;i>=0;i--){const q=r*.0012+i*Math.PI/5-Math.PI/2,R=i%2?r*.5:r;const X=720+Math.cos(q)*R,Y=540+Math.sin(q)*R;i===9?g.moveTo(X,Y):g.lineTo(X,Y)}g.closePath()}else g.arc(720,k==='iris'?540:480,r,0,7,true)}g.fill('evenodd');g.restore()};
+ const u=t-sc.t0,e=sc.t1-t;const mask=(r,k)=>{g.save();g.fillStyle='#0d0720';g.beginPath();g.rect(0,0,W,H);if(r>2){if(k==='star'){for(let i=9;i>=0;i--){const q=r*.0012+i*Math.PI/5-Math.PI/2,R=i%2?r*.5:r;const X=720+Math.cos(q)*R,Y=540+Math.sin(q)*R;i===9?g.moveTo(X,Y):g.lineTo(X,Y)}g.closePath()}else{g.moveTo(720+r,540);g.arc(720,540,r,0,Math.PI*2,true);g.closePath()}}g.fill('evenodd');g.restore()};
  if(sc.wipe&&u<.6)mask(ease(u/.6)*1900,'star');if(nx&&nx.wipe&&e<.45)mask(ease(e/.45)*1900,'star');if(sc.iris&&u<.9)mask(ease(u/.9)*920,'iris');if(nx&&nx.iris&&e<.9)mask(ease(e/.9)*920,'iris');
  let fade=0;if(i===0)fade=1-u/.8;if(sc.id==='end'&&u<1)fade=1-u;if(nx&&nx.id==='end'&&e<.7)fade=1-e/.7;if((sc.id==='bye'||sc.id==='title')&&u<.35)fade=1-u/.35;if(nx&&(nx.id==='bye'||nx.id==='title')&&e<.3)fade=1-e/.3;if(!nx&&e<1.6)fade=1-(e-.3)/1.3;if(fade>0){g.fillStyle=`rgba(8,4,20,${clamp(fade)})`;g.fillRect(0,0,W,H)}
  post(g,f)}
