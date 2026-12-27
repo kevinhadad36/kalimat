@@ -1,0 +1,227 @@
+1
+00:00:24,646 --> 00:00:25,972
+Narratrice : L'étoile tombée.
+
+2
+00:00:28,561 --> 00:00:32,888
+Narratrice : Ce soir-là, au bout du monde, le vieux phare s'éveillait doucement.
+
+3
+00:00:33,627 --> 00:00:36,954
+Mirabelle : Regardez ! La toute première étoile !
+
+4
+00:00:39,093 --> 00:00:43,372
+Barnabé : Oh... elle est jolie. On dirait une miette de brioche.
+
+5
+00:00:43,961 --> 00:00:49,386
+Gaspard : Une miette ? Barnabé, c'est une boule de gaz, à six mille degrés !
+
+6
+00:00:49,975 --> 00:00:53,087
+Barnabé : Alors, c'est une brioche trop cuite.
+
+7
+00:00:59,926 --> 00:01:02,077
+Gaspard : Elle est tombée dans la forêt des Murmures.
+
+8
+00:01:02,666 --> 00:01:04,829
+Mirabelle : Alors, qu'est-ce qu'on attend ?
+
+9
+00:01:05,418 --> 00:01:06,935
+Barnabé : Euh... le petit déjeuner ?
+
+10
+00:01:08,974 --> 00:01:12,513
+Gaspard : Carte, boussole... et mon attrape-étoile automatique !
+
+11
+00:01:14,702 --> 00:01:16,402
+Gaspard : Il est encore... en rodage.
+
+12
+00:01:17,342 --> 00:01:19,863
+Barnabé : Et s'il y a des monstres, dans la forêt ?
+
+13
+00:01:20,452 --> 00:01:25,170
+Mirabelle : Si tu as peur, tiens ma main. Moi aussi, j'ai un peu peur.
+
+14
+00:01:25,759 --> 00:01:27,816
+Barnabé : Toi ? Tu as peur ?
+
+15
+00:01:28,455 --> 00:01:33,421
+Mirabelle : Bien sûr. Le courage, c'est avoir peur... et y aller quand même.
+
+16
+00:01:34,260 --> 00:01:38,568
+Barnabé : Alors, j'emporte la lanterne. Et six brioches !
+
+17
+00:01:43,057 --> 00:01:44,792
+Barnabé : Vous avez entendu ?
+
+18
+00:01:45,331 --> 00:01:46,216
+Gaspard : C'est le vent.
+
+19
+00:01:47,755 --> 00:01:48,568
+Barnabé : Et ça ?
+
+20
+00:01:49,157 --> 00:01:50,843
+Gaspard : Ça, c'est ton ventre.
+
+21
+00:01:53,682 --> 00:01:55,871
+Gaspard : Des yeux ! Des dizaines d'yeux !
+
+22
+00:01:56,461 --> 00:01:56,942
+Barnabé : Aaaah !
+
+23
+00:01:57,482 --> 00:01:59,463
+Mirabelle : Attendez... ce sont des lucioles !
+
+24
+00:02:01,352 --> 00:02:03,299
+Mirabelle : Elles nous montrent le chemin !
+
+25
+00:02:07,238 --> 00:02:11,283
+Mirabelle : Bonsoir, petite étoile. Tu t'es fait mal ?
+
+26
+00:02:11,873 --> 00:02:13,439
+Lumi : Un peu... Je m'appelle Lumi.
+
+27
+00:02:14,078 --> 00:02:19,276
+Mirabelle : Moi, c'est Mirabelle. Et voici Gaspard, et Barnabé.
+
+28
+00:02:20,015 --> 00:02:23,456
+Lumi : J'ai glissé de ma constellation... et ma lumière s'éteint.
+
+29
+00:02:24,095 --> 00:02:27,899
+Lumi : Si je ne rentre pas avant l'aube, je deviendrai un caillou.
+
+30
+00:02:28,538 --> 00:02:33,485
+Barnabé : Un caillou ? Oh non... Tiens. C'est ma dernière brioche.
+
+31
+00:02:34,224 --> 00:02:35,835
+Lumi : Oh ! C'est tout chaud !
+
+32
+00:02:36,574 --> 00:02:39,457
+Gaspard : J'ai la solution : la catapulte !
+
+33
+00:02:40,196 --> 00:02:42,646
+Gaspard : Angle parfait ! Trois... deux... un...
+
+34
+00:02:46,785 --> 00:02:48,140
+Gaspard : Erreur... de calcul.
+
+35
+00:02:49,179 --> 00:02:54,168
+Mirabelle : Les amis ! Le phare ! Sa lumière monte jusqu'au ciel !
+
+36
+00:02:56,257 --> 00:02:59,277
+Gaspard : Un chemin de lumière... mais oui ! C'est génial !
+
+37
+00:03:04,066 --> 00:03:06,934
+Barnabé : Tiens bon, Lumi ! On arrive !
+
+38
+00:03:08,323 --> 00:03:09,933
+Lumi : Je me sens... toute froide.
+
+39
+00:03:11,322 --> 00:03:14,281
+Mirabelle : Plus vite ! Le jour se lève bientôt !
+
+40
+00:03:17,820 --> 00:03:20,648
+Barnabé : Il y a combien de marches, déjà ?
+
+41
+00:03:21,387 --> 00:03:22,502
+Gaspard : Trois cent douze.
+
+42
+00:03:23,241 --> 00:03:24,454
+Barnabé : Trois cent douze ?!
+
+43
+00:03:27,293 --> 00:03:30,342
+Gaspard : Catastrophe ! Le mécanisme est coincé !
+
+44
+00:03:30,931 --> 00:03:35,626
+Mirabelle : Il faut lever la lentille vers le ciel ! Mais elle est trop lourde !
+
+45
+00:03:36,265 --> 00:03:37,920
+Lumi : Mes amis... l'aube arrive...
+
+46
+00:03:38,759 --> 00:03:41,152
+Barnabé : C'est haut... c'est très, très haut...
+
+47
+00:03:43,391 --> 00:03:46,236
+Barnabé : J'ai peur. Mais j'y vais quand même !
+
+48
+00:03:52,325 --> 00:03:54,175
+Mirabelle : Barnabé, tu as réussi !
+
+49
+00:03:55,564 --> 00:03:57,359
+Lumi : Vous allez me manquer, mes amis.
+
+50
+00:03:58,098 --> 00:04:01,287
+Barnabé : Tiens. Une brioche, pour la route.
+
+51
+00:04:01,926 --> 00:04:04,795
+Mirabelle : Mais... tu avais dit que c'était la dernière !
+
+52
+00:04:05,434 --> 00:04:07,510
+Barnabé : J'ai peut-être mal compté.
+
+53
+00:04:09,099 --> 00:04:14,872
+Lumi : Merci, Mirabelle. Merci, Gaspard. Et merci, Barnabé !
+
+54
+00:04:23,511 --> 00:04:26,378
+Gaspard : Regardez ! Une nouvelle constellation !
+
+55
+00:04:27,217 --> 00:04:29,629
+Barnabé : On dirait... une brioche !
+
+56
+00:04:32,868 --> 00:04:34,864
+Mirabelle : Bonne nuit, petite étoile.
+
+57
+00:04:35,703 --> 00:04:41,707
+Narratrice : Et depuis cette nuit, quand un marin se perd en mer... une petite étoile lui montre le chemin.
