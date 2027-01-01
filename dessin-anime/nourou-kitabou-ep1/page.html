@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Luckiest;src:url(fonts/luckiest-guy.woff2)}@font-face{font-family:Chewy;src:url(fonts/chewy.woff2)}</style><canvas id=c width=1440 height=1080></canvas>
+<script src=script.js></script><script src=core.js></script><script src=chars.js></script><script src=bg.js></script><script src=engine.js></script><script src=film2.js></script>
+<script>const G0=document.getElementById('c').getContext('2d',{willReadFrequently:true});async function boot(v){await document.fonts.load('40px Luckiest','É');await document.fonts.load('40px Chewy','é');return prep(v)}
+function shot(f,q=.93){drawFrame(G0,f);return document.getElementById('c').toDataURL('image/jpeg',q).slice(23)}</script>
