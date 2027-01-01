@@ -4,7 +4,7 @@ from chars3 import *;from setv import village
 import warnings;warnings.filterwarnings('ignore')
 S=bpy.context.scene;village();N=nourou((0,0,.05));K=kitabou((0,0,.05))
 cam=bpy.data.cameras.new('c');co=add(cam,'cam');S.camera=co
-VO=json.load(open('../ep2/voice.json'));T0,T1=1.95,1.95+VO['durs'][0]+.3;END=T1+VO['durs'][1]+1.1
+VO=json.load(open('../ep1/voice.json'));T0,T1=1.95,1.95+VO['durs'][0]+.3;END=T1+VO['durs'][1]+1.1
 def tr(t,ks):
     if t<=ks[0][0]:return ks[0][1]
     for(a,x),(b,y) in zip(ks,ks[1:]):
