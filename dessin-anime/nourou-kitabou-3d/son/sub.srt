@@ -1,0 +1,275 @@
+1
+00:00:09,145 --> 00:00:12,487
+Nourou : Ahhh ! Quelle belle journée à Madinat Al-Ilm !
+
+2
+00:00:12,550 --> 00:00:15,214
+Kitabou : Tu sais, Nourou, tu dis ça presque tous les jours !
+
+3
+00:00:15,277 --> 00:00:22,559
+Nourou : Et alors ? Alhamdulillah ! Chaque journée est une belle occasion de découvrir quelque chose !
+
+4
+00:00:23,521 --> 00:00:27,078
+Maryam : As-salâm alaykoum, Nourou ! As-salâm alaykoum, Kitabou !
+
+5
+00:00:27,141 --> 00:00:28,974
+Nourou et Kitabou : Wa alaykoum as-salâm, Maryam !
+
+6
+00:00:29,037 --> 00:00:32,378
+Maryam : Vous pouvez venir ? Il y a quelque chose de bizarre dans le jardin !
+
+7
+00:00:32,441 --> 00:00:36,178
+Nourou : Quelque chose de bizarre ?! J'ADORE les choses bizarres !
+
+8
+00:00:36,241 --> 00:00:38,544
+Kitabou : Attends, Nourou. Laissons-la nous expliquer.
+
+9
+00:00:38,607 --> 00:00:41,163
+Maryam : La grande lanterne du jardin ne brille plus !
+
+10
+00:00:41,226 --> 00:00:43,818
+Nourou : QUOI ?! Mais elle éclaire tout le chemin !
+
+11
+00:00:43,881 --> 00:00:45,419
+Kitabou : Allons voir ça.
+
+12
+00:00:48,182 --> 00:00:50,736
+Nourou : Oh non ! Elle ne brille vraiment plus !
+
+13
+00:00:50,799 --> 00:00:54,085
+Kitabou : C'est étrange… Elle fonctionnait encore tout à l'heure.
+
+14
+00:00:54,148 --> 00:00:57,724
+Youssouf : As-salâm alaykoum ! J'ai entendu que vous aviez besoin d'aide !
+
+15
+00:00:57,787 --> 00:01:01,397
+Maryam : Wa alaykoum as-salâm ! Regarde, la lanterne est éteinte !
+
+16
+00:01:01,460 --> 00:01:03,645
+Youssouf : Peut-être qu'elle a perdu sa lumière ?
+
+17
+00:01:03,708 --> 00:01:08,695
+Nourou : Mais comment on peut perdre une lumière ?! Elle est où ? Sous un caillou ? Dans une chaussure ?
+
+18
+00:01:09,658 --> 00:01:14,736
+Kitabou : Attendez ! Et si nous cherchions plutôt ce qui a empêché la lanterne de fonctionner ?
+
+19
+00:01:15,399 --> 00:01:20,488
+Kitabou : Hé ! Toi, derrière l'écran ! À ton avis, qu'est-ce qui pourrait empêcher une lanterne de briller ?
+
+20
+00:01:23,151 --> 00:01:26,756
+Kitabou : Tu penses qu'elle est cassée ? Ou peut-être qu'il lui manque quelque chose ?
+
+21
+00:01:27,239 --> 00:01:33,138
+Kitabou : Une lanterne a besoin d'une source de lumière pour éclairer. Mais ici, il faut d'abord découvrir ce qui ne fonctionne plus !
+
+22
+00:01:33,201 --> 00:01:35,145
+Kitabou : Allez, reprenons notre enquête !
+
+23
+00:01:35,208 --> 00:01:36,778
+Nourou : Je vais chercher par ici !
+
+24
+00:01:37,871 --> 00:01:41,229
+Kitabou : Nourou, doucement ! Il faut observer avant d'agir.
+
+25
+00:01:41,662 --> 00:01:43,361
+Nourou : J'ai trouvé quelque chose !
+
+26
+00:01:43,424 --> 00:01:44,781
+Maryam : Une feuille ?
+
+27
+00:01:44,843 --> 00:01:47,701
+Nourou : Euh… Oui. C'est déjà un début !
+
+28
+00:01:49,064 --> 00:01:51,140
+Maryam : Regardez ! Qu'est-ce que c'est ?
+
+29
+00:01:52,103 --> 00:01:57,745
+Kitabou : Hmm… On dirait une petite pièce métallique. Elle pourrait appartenir à la lanterne.
+
+30
+00:01:57,808 --> 00:02:01,597
+Kitabou : Les amis, vous avez bien regardé ? Qu'est-ce que Maryam vient de trouver ?
+
+31
+00:02:04,260 --> 00:02:12,488
+Kitabou : Oui ! Une petite pièce métallique ! Tu sais, un mécanisme est un ensemble de pièces qui fonctionnent ensemble pour faire marcher quelque chose.
+
+32
+00:02:12,551 --> 00:02:16,658
+Kitabou : Par exemple, dans une horloge, il y a un mécanisme qui permet aux aiguilles de tourner !
+
+33
+00:02:16,721 --> 00:02:19,852
+Kitabou : Et maintenant, découvrons à quoi sert cette petite pièce !
+
+34
+00:02:20,235 --> 00:02:23,151
+Youssouf : Euh… Je crois que je sais d'où elle vient…
+
+35
+00:02:23,214 --> 00:02:24,935
+Maryam : Qu'est-ce que tu veux dire, Youssouf ?
+
+36
+00:02:24,998 --> 00:02:31,401
+Youssouf : Tout à l'heure, je voulais regarder comment la lanterne fonctionnait. J'ai touché une petite pièce et elle est tombée.
+
+37
+00:02:31,464 --> 00:02:33,393
+Maryam : C'est toi qui l'as déplacée ?
+
+38
+00:02:33,456 --> 00:02:42,321
+Youssouf : Oui… J'ai eu peur de me faire gronder. Alors je l'ai cachée derrière l'arbre. Je suis désolé…
+
+39
+00:02:42,384 --> 00:02:45,840
+Nourou : Oh, Youssouf… Ça arrive de faire des erreurs.
+
+40
+00:02:45,903 --> 00:02:49,543
+Kitabou : Mais il faut toujours essayer de dire la vérité et de réparer ce qu'on a fait.
+
+41
+00:02:50,105 --> 00:02:53,225
+Kitabou : Dis-moi, est-ce que tu sais ce que veut dire être sincère ?
+
+42
+00:02:56,008 --> 00:03:07,609
+Kitabou : Être sincère, c'est dire la vérité et ne pas chercher à tromper les autres. En Islam, la sincérité est une très belle qualité. Un musulman doit essayer d'être honnête, même lorsque ce n'est pas facile.
+
+43
+00:03:07,672 --> 00:03:12,592
+Kitabou : Et tu sais quoi ? Quand on fait une erreur, on peut la reconnaître et essayer de la réparer.
+
+44
+00:03:12,655 --> 00:03:15,913
+Kitabou : Allez, voyons si nos amis vont réussir à rallumer la lanterne !
+
+45
+00:03:16,296 --> 00:03:18,421
+Youssouf : Vous voulez bien m'aider à la remettre ?
+
+46
+00:03:18,484 --> 00:03:21,561
+Nourou : Bien sûr ! Bismillah ! Au travail !
+
+47
+00:03:21,624 --> 00:03:25,987
+Kitabou : Il faut remettre cette petite pièce à sa place. Mais attention, doucement.
+
+48
+00:03:27,870 --> 00:03:28,814
+Youssouf : Comme ça ?
+
+49
+00:03:28,877 --> 00:03:33,094
+Kitabou : Un tout petit peu vers la gauche… Voilà !
+
+50
+00:03:37,637 --> 00:03:40,814
+Maryam : MachaAllah ! Regardez comme c'est beau !
+
+51
+00:03:40,877 --> 00:03:42,195
+Youssouf : On a réussi !
+
+52
+00:03:42,258 --> 00:03:44,787
+Nourou : OUIIIII ! Alhamdulillah !
+
+53
+00:03:45,129 --> 00:03:51,773
+Kitabou : Finalement, la lumière n'avait pas disparu. Il fallait simplement retrouver la petite pièce qui lui manquait.
+
+54
+00:03:51,836 --> 00:03:53,860
+Youssouf : Merci de m'avoir aidé, les amis.
+
+55
+00:03:53,923 --> 00:03:55,681
+Maryam : Et merci d'avoir dit la vérité.
+
+56
+00:03:57,424 --> 00:04:00,511
+Maman : Maryam ! Il est temps de rentrer, ma chérie !
+
+57
+00:04:00,574 --> 00:04:02,322
+Maryam : J'arrive, maman !
+
+58
+00:04:02,385 --> 00:04:04,226
+Maryam : C'était une belle aventure !
+
+59
+00:04:04,289 --> 00:04:07,535
+Nourou : Et surtout, une aventure lumineuse !
+
+60
+00:04:07,598 --> 00:04:09,998
+Kitabou : Tu ne pouvais pas t'en empêcher, hein ?
+
+61
+00:04:10,061 --> 00:04:12,017
+Nourou : Jamais !
+
+62
+00:04:18,400 --> 00:04:21,662
+Nourou : Coucou les amis !!! Alors, vous avez aimé notre aventure ?
+
+63
+00:04:21,724 --> 00:04:24,502
+Nourou : Dis-moi… Qu'est-ce qu'on a découvert aujourd'hui ?
+
+64
+00:04:27,165 --> 00:04:33,425
+Nourou : Ouiii ! Youssouf avait fait une erreur, mais il a finalement décidé de dire la vérité !
+
+65
+00:04:33,488 --> 00:04:37,140
+Kitabou : Et nous avons appris que la sincérité, c'est très important en Islam !
+
+66
+00:04:37,203 --> 00:04:43,098
+Nourou : Exactement ! Et tu sais quoi ? Quand on fait une erreur, on peut toujours essayer de la réparer !
+
+67
+00:04:43,160 --> 00:04:46,334
+Kitabou : Alors, les amis, n'oubliez pas ce qu'on a découvert aujourd'hui !
+
+68
+00:04:46,397 --> 00:04:53,567
+Nourou : Et surtout, prépare-toi… Parce qu'une nouvelle aventure nous attend très bientôt !
+
+69
+00:04:53,630 --> 00:04:55,882
+Nourou et Kitabou : À très vite ! As-salâm alaykoum !
